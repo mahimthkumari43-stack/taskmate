@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskMate · New task</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="theme.js"></script></head><body>
+<div class="app">
+<aside class="sidebar">
+<a class="brand" href="dashboard.html"><img src="images/taskmate-mark.png" alt="">TaskMate</a>
+<small>Your workspace</small><a class="nav" href="dashboard.html"><img src="images/icons/dashboard.svg" alt="">Dashboard</a><a class="nav active" href="new-task.html"><img src="images/icons/tasks.svg" alt="">My Tasks<span class="count">12</span></a><a class="nav" href="calendar.html"><img src="images/icons/calendar.svg" alt="">Calendar</a><a class="nav" href="completed.html"><img src="images/icons/completed.svg" alt="">Completed Tasks</a><a class="nav gap" href="settings.html"><img src="images/icons/settings.svg" alt="">Settings</a>
+<div class="reminder"><img src="images/icons/heart.svg" alt=""><b>You’re doing great.</b><p>Small steps today.<br>Big things tomorrow.</p><a href="#">One task at a time ↗</a></div>
+<a class="me" href="settings.html"><img src="images/profile.png" alt=""><div><b>Sophie Bennett</b><span>Personal workspace</span></div></a>
+</aside>
+<div class="workspace">
+<header class="topbar"><div class="crumb">My tasks / New task</div>
+<div class="search"><img src="images/icons/search.svg" alt="">Search your tasks...<kbd>⌘ K</kbd></div>
+<a class="bell" href="#"><img src="images/icons/bell.svg" alt="Notifications"><i></i></a>
+<a class="profile" href="settings.html"><img class="av" src="images/profile.png" alt=""><div><b>Sophie</b><span>Personal account</span></div><img class="chev" src="images/icons/chevron-down.svg" alt=""></a></header>
+<main class="content">
+<a class="back" href="dashboard.html">← Back to dashboard</a>
+<div class="head"><div><h1>Make room for a new plan.</h1><p>Big idea or tiny to-do, give it a little home here.</p></div></div>
+<div class="two" style="grid-template-columns:1fr 360px"><form class="card" style="padding:22px 27px 36px;border-radius:18px" action="dashboard.html">
+<h3>Task details</h3><p class="sub">A little clarity goes a long way.</p>
+<p class="field-l" style="margin-top:38px">Task title *</p><input class="tx" placeholder="e.g. Plan something wonderful" required>
+<p class="field-l">Description</p><textarea class="tx" maxlength="500" placeholder="Add notes, details or a little inspiration..."></textarea><p class="hint" style="text-align:right">0 / 500</p>
+<div class="cols"><div><p class="field-l">Due date</p><div style="display:flex;gap:10px"><input class="tx" type="date" value="2026-11-16"><input class="tx" type="time" style="width:140px;flex:none" aria-label="Due time"></div></div><div><p class="field-l">Category</p><select class="tx" style="height:52px"><option>Personal</option><option>Work</option><option>Wellness</option></select></div></div>
+<p class="field-l">Priority</p><div class="prios"><input type="radio" name="p" id="h"><label class="h" for="h"><i></i>High</label><input type="radio" name="p" id="m" checked><label class="m" for="m"><i></i>Medium ✓</label><input type="radio" name="p" id="l"><label class="l" for="l"><i></i>Low</label></div>
+<div class="form-foot"><small>* Required field</small><a class="btn-o" href="dashboard.html">Cancel</a><button class="cta" type="submit">Save task</button></div></form>
+<aside class="stack"><div class="soft rose" style="padding:26px;border-radius:18px"><img src="images/icons/sparkle.svg" alt="" width="28"><h3 style="font-size:21px;margin-top:24px">Start small, feel good.</h3><p style="font-size:13px;margin-top:14px">The best task is one you can actually finish. Keep it simple and specific.</p><div class="steps" style="margin-top:36px"><p><b>01</b>Give it a clear action</p><p><b>02</b>Choose a realistic date</p><p><b>03</b>Leave room to breathe</p></div></div>
+<div class="card" style="border-radius:18px"><p class="eyebrow muted">Your next little win</p><h3 style="margin:26px 0 14px">Something wonderful</h3><p class="sub">Personal · Due Nov 16</p><span class="tag pri-med" style="margin-top:24px;padding:5px 13px;font-size:11px">Medium</span></div>
+<p class="hint">You can always come back and edit the details.</p></aside></div></main></div></div><script src="app.js" defer></script></body></html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskMate · Settings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="theme.js"></script></head><body>
+<div class="app">
+<aside class="sidebar">
+<a class="brand" href="dashboard.html"><img src="images/taskmate-mark.png" alt="">TaskMate</a>
+<small>Your workspace</small><a class="nav" href="dashboard.html"><img src="images/icons/dashboard.svg" alt="">Dashboard</a><a class="nav" href="new-task.html"><img src="images/icons/tasks.svg" alt="">My Tasks<span class="count">12</span></a><a class="nav" href="calendar.html"><img src="images/icons/calendar.svg" alt="">Calendar</a><a class="nav" href="completed.html"><img src="images/icons/completed.svg" alt="">Completed Tasks</a><a class="nav gap active" href="settings.html"><img src="images/icons/settings.svg" alt="">Settings</a>
+<div class="reminder"><img src="images/icons/heart.svg" alt=""><b>You’re doing great.</b><p>Small steps today.<br>Big things tomorrow.</p><a href="#">One task at a time ↗</a></div>
+<a class="me" href="settings.html"><img src="images/profile.png" alt=""><div><b>Sophie Bennett</b><span>Personal workspace</span></div></a>
+</aside>
+<div class="workspace">
+<header class="topbar"><div class="crumb">My account</div>
+<div class="search"><img src="images/icons/search.svg" alt="">Search your tasks...<kbd>⌘ K</kbd></div>
+<a class="bell" href="#"><img src="images/icons/bell.svg" alt="Notifications"><i></i></a>
+<a class="profile" href="settings.html"><img class="av" src="images/profile.png" alt=""><div><b>Sophie</b><span>Personal account</span></div><img class="chev" src="images/icons/chevron-down.svg" alt=""></a></header>
+<main class="content">
+<p class="eyebrow">A space that feels like you</p>
+<div class="head" style="margin-top:6px"><div><h1>Your profile &amp; preferences.</h1><p>A few little details to make TaskMate your own.</p></div></div>
+<div class="two" style="grid-template-columns:1fr 360px"><div class="stack"><section class="card" style="border-radius:17px;padding:27px"><div class="avatar"><img src="images/sophie-photo.png" alt=""><div><h3>Sophie Bennett</h3><p class="sub" style="margin-top:12px">A little more intentional, every day.</p></div><a class="btn-o" href="#">Edit profile</a></div>
+<div class="cols" style="margin-top:24px"><div><p class="field-l" style="margin:0 0 12px">Full name</p><input class="tx" value="Sophie Bennett"></div><div><p class="field-l" style="margin:0 0 12px">Email address</p><input class="tx" value="sophie.bennett@email.com"></div></div><p class="hint" style="margin-top:24px">Your email is only used for account updates and reminders.</p></section>
+<form class="card" style="padding:23px 27px 36px"><h3>Keep your account safe</h3><p class="sub">A little security goes a long way.</p>
+<p class="field-l" style="margin-top:32px">Current password</p><input class="tx" type="password" value="••••••••••••">
+<div class="cols"><div><p class="field-l">New password</p><input class="tx" type="password" placeholder="At least 8 characters"></div><div><p class="field-l">Confirm new password</p><input class="tx" type="password" placeholder="Re-enter new password"></div></div></form>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:20px"><span></span><button class="cta" style="width:163px;height:44px;font-size:12px">Update password</button></div></div>
+<aside class="stack"><section class="card" style="padding:23px"><h3>Make yourself at home</h3><p class="field-l" style="font-size:12px;margin-top:30px">Appearance</p><div class="seg"><span class="on">☼ Light</span><span>☾ Dark</span></div><hr><h3 style="font-size:14px">Notifications</h3><div class="pref"><div><b>Task reminders</b><span>A nudge before a due date</span></div><div class="sw on" role="switch" aria-checked="true"></div></div><div class="pref"><div><b>Daily digest</b><span>Your day, in one little email</span></div><div class="sw on" role="switch" aria-checked="true"></div></div><div class="pref"><div><b>Weekly summary</b><span>Celebrate your progress</span></div><div class="sw" role="switch" aria-checked="false"></div></div></section>
+<section class="card" style="padding:23px"><h3 style="font-size:17px">Taking a little break?</h3><p class="sub" style="font-size:12px;margin:14px 0 28px">Your plans will be right here<br>when you get back.</p><a class="btn-o" href="login.html" style="width:100%;color:var(--rose)">Log out</a></section>
+<p class="hint">TaskMate v1.0 · Made for your everyday</p></aside></div></main></div></div><script src="app.js" defer></script></body></html>
